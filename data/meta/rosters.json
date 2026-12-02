@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T02:05:42+00:00",
+ "fetched_at": "2026-12-02T16:07:52+00:00",
  "teams": {
   "1": [
    {
@@ -118,6 +118,11 @@
     "tag": "Owakening"
    },
    {
+    "id": 308,
+    "role": "player",
+    "tag": "Renegade"
+   },
+   {
     "id": 41,
     "role": "player",
     "tag": "Skyz"
@@ -126,11 +131,6 @@
     "id": 414,
     "role": "player",
     "tag": "Nejra"
-   },
-   {
-    "id": 308,
-    "role": "player",
-    "tag": "Renegade"
    }
   ],
   "27": [
@@ -245,14 +245,14 @@
   ],
   "743": [
    {
-    "id": 97,
-    "role": "player",
-    "tag": "Abuzah"
-   },
-   {
     "id": 114,
     "role": "player",
     "tag": "04"
+   },
+   {
+    "id": 97,
+    "role": "player",
+    "tag": "Abuzah"
    },
    {
     "id": 12,
