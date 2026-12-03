@@ -2917,13 +2917,6 @@
    "name_short": "TX"
   },
   {
-   "color_hex": "#734FD0",
-   "id": 11,
-   "logo_main": "https://dfpiiufxcciujugzjvgx.supabase.co/storage/v1/object/public/teams/Team%20Logos/Minnesota_ROKKR_RED.webp?t=2024-12-13T22%3A20%3A15.391Z",
-   "name": "G2 Minnesota",
-   "name_short": "MIN"
-  },
-  {
    "color_hex": "#b966ff",
    "id": 12,
    "logo_main": "https://dfpiiufxcciujugzjvgx.supabase.co/storage/v1/object/public/teams/Team%20Logos/Toronto_KOIlogo_square.webp",
@@ -2971,6 +2964,13 @@
    "logo_main": "https://dfpiiufxcciujugzjvgx.supabase.co/storage/v1/object/public/teams/Team%20Logos/M80Boston.webp",
    "name": "M80 Boston",
    "name_short": "M80"
+  },
+  {
+   "color_hex": "#b2a268",
+   "id": 1189,
+   "logo_main": "https://dfpiiufxcciujugzjvgx.supabase.co/storage/v1/object/public/teams/Team%20Logos/Houston_Empire_sm.webp",
+   "name": "Houston Empire",
+   "name_short": "HOU"
   }
  ]
 }

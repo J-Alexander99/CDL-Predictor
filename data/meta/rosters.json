@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-02T16:07:52+00:00",
+ "fetched_at": "2026-12-03T18:11:01+00:00",
  "teams": {
   "1": [
    {
@@ -21,28 +21,6 @@
     "id": 399,
     "role": "player",
     "tag": "Alluka"
-   }
-  ],
-  "11": [
-   {
-    "id": 178,
-    "role": "player",
-    "tag": "Abe"
-   },
-   {
-    "id": 84,
-    "role": "player",
-    "tag": "Prolute"
-   },
-   {
-    "id": 89,
-    "role": "player",
-    "tag": "Spart"
-   },
-   {
-    "id": 30,
-    "role": "player",
-    "tag": "TJHaLy"
    }
   ],
   "1176": [
@@ -67,6 +45,7 @@
     "tag": "Nastie"
    }
   ],
+  "1189": [],
   "12": [
    {
     "id": 9,
