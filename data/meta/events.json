@@ -4940,28 +4940,28 @@
     "datetime": "2026-12-06T19:00:00+00:00",
     "id": 358253,
     "round": "Group Play A Lower Qualifier Round",
-    "status": "upcoming",
+    "status": "complete",
     "team_1_id": 743,
     "team_1_name": "Paris Gentle Mates",
-    "team_1_score": null,
+    "team_1_score": 3,
     "team_2_id": 744,
     "team_2_name": "Huntsmen",
-    "team_2_score": null,
-    "winner_id": null
+    "team_2_score": 0,
+    "winner_id": 743
    },
    {
     "best_of": 5,
     "datetime": "2026-12-06T20:30:00+00:00",
     "id": 358254,
     "round": "Group Play B Lower Qualifier Round",
-    "status": "upcoming",
+    "status": "complete",
     "team_1_id": 63,
     "team_1_name": "Cloud9 New York",
-    "team_1_score": null,
+    "team_1_score": 2,
     "team_2_id": 1176,
     "team_2_name": "M80 Boston",
-    "team_2_score": null,
-    "winner_id": null
+    "team_2_score": 3,
+    "winner_id": 1176
    },
    {
     "best_of": 5,

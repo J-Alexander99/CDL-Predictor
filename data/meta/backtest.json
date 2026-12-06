@@ -1,11 +1,11 @@
 {
  "calibration": [
   {
-   "actual": 0.5521,
+   "actual": 0.5492,
    "hi": 0.6,
    "lo": 0.5,
-   "n": 192,
-   "predicted": 0.551
+   "n": 193,
+   "predicted": 0.5512
   },
   {
    "actual": 0.6648,
@@ -15,10 +15,10 @@
    "predicted": 0.6501
   },
   {
-   "actual": 0.7973,
+   "actual": 0.7987,
    "hi": 0.8,
    "lo": 0.7,
-   "n": 148,
+   "n": 149,
    "predicted": 0.7457
   },
   {
@@ -37,7 +37,7 @@
   }
  ],
  "eval_from": "2025-01-01",
- "generated": "2026-12-06T03:16:47+00:00",
+ "generated": "2026-12-06T21:54:32+00:00",
  "model_version": "3.0",
  "seasons": {
   "2025": {
@@ -95,57 +95,57 @@
    }
   },
   "2027": {
-   "exact_score": 0.3,
+   "exact_score": 0.2885,
    "maps_model": {
-    "accuracy": 0.6231,
-    "brier": 0.2341,
-    "log_loss": 0.6614,
-    "n": 199
+    "accuracy": 0.6184,
+    "brier": 0.2333,
+    "log_loss": 0.6597,
+    "n": 207
    },
    "series_coinflip": {
     "accuracy": 0.5,
     "brier": 0.25,
     "log_loss": 0.6931,
-    "n": 50
-   },
-   "series_elo": {
-    "accuracy": 0.68,
-    "brier": 0.2279,
-    "log_loss": 0.6783,
-    "n": 50
-   },
-   "series_model": {
-    "accuracy": 0.66,
-    "brier": 0.2124,
-    "log_loss": 0.616,
-    "n": 50
-   }
-  },
-  "all": {
-   "exact_score": 0.2997,
-   "maps_model": {
-    "accuracy": 0.6058,
-    "brier": 0.233,
-    "log_loss": 0.6582,
-    "n": 2565
-   },
-   "series_coinflip": {
-    "accuracy": 0.5,
-    "brier": 0.25,
-    "log_loss": 0.6931,
-    "n": 624
+    "n": 52
    },
    "series_elo": {
     "accuracy": 0.6731,
-    "brier": 0.2144,
-    "log_loss": 0.6295,
-    "n": 624
+    "brier": 0.2275,
+    "log_loss": 0.6756,
+    "n": 52
    },
    "series_model": {
-    "accuracy": 0.6843,
+    "accuracy": 0.6538,
+    "brier": 0.212,
+    "log_loss": 0.6148,
+    "n": 52
+   }
+  },
+  "all": {
+   "exact_score": 0.2987,
+   "maps_model": {
+    "accuracy": 0.6055,
+    "brier": 0.233,
+    "log_loss": 0.6581,
+    "n": 2573
+   },
+   "series_coinflip": {
+    "accuracy": 0.5,
+    "brier": 0.25,
+    "log_loss": 0.6931,
+    "n": 626
+   },
+   "series_elo": {
+    "accuracy": 0.6725,
+    "brier": 0.2144,
+    "log_loss": 0.6294,
+    "n": 626
+   },
+   "series_model": {
+    "accuracy": 0.6837,
     "brier": 0.2056,
     "log_loss": 0.5998,
-    "n": 624
+    "n": 626
    }
   }
  }
