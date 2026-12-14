@@ -1,11 +1,11 @@
 {
  "calibration": [
   {
-   "actual": 0.5522,
+   "actual": 0.5545,
    "hi": 0.6,
    "lo": 0.5,
-   "n": 201,
-   "predicted": 0.5516
+   "n": 202,
+   "predicted": 0.5515
   },
   {
    "actual": 0.6667,
@@ -37,7 +37,7 @@
   }
  ],
  "eval_from": "2025-01-01",
- "generated": "2026-12-13T23:49:59+00:00",
+ "generated": "2026-12-14T14:07:52+00:00",
  "model_version": "3.0",
  "seasons": {
   "2025": {
@@ -95,57 +95,57 @@
    }
   },
   "2027": {
-   "exact_score": 0.2836,
+   "exact_score": 0.2794,
    "maps_model": {
-    "accuracy": 0.6326,
-    "brier": 0.23,
-    "log_loss": 0.6527,
-    "n": 264
+    "accuracy": 0.632,
+    "brier": 0.2304,
+    "log_loss": 0.6534,
+    "n": 269
    },
    "series_coinflip": {
     "accuracy": 0.5,
     "brier": 0.25,
     "log_loss": 0.6931,
-    "n": 67
+    "n": 68
    },
    "series_elo": {
-    "accuracy": 0.6716,
+    "accuracy": 0.6765,
     "brier": 0.2206,
-    "log_loss": 0.6519,
-    "n": 67
+    "log_loss": 0.6517,
+    "n": 68
    },
    "series_model": {
-    "accuracy": 0.6716,
-    "brier": 0.2065,
-    "log_loss": 0.6022,
-    "n": 67
+    "accuracy": 0.6765,
+    "brier": 0.2069,
+    "log_loss": 0.6031,
+    "n": 68
    }
   },
   "all": {
-   "exact_score": 0.298,
+   "exact_score": 0.2975,
    "maps_model": {
     "accuracy": 0.6072,
-    "brier": 0.2326,
-    "log_loss": 0.6574,
-    "n": 2630
+    "brier": 0.2327,
+    "log_loss": 0.6575,
+    "n": 2635
    },
    "series_coinflip": {
     "accuracy": 0.5,
     "brier": 0.25,
     "log_loss": 0.6931,
-    "n": 641
+    "n": 642
    },
    "series_elo": {
-    "accuracy": 0.6724,
+    "accuracy": 0.6729,
     "brier": 0.214,
-    "log_loss": 0.628,
-    "n": 641
+    "log_loss": 0.6281,
+    "n": 642
    },
    "series_model": {
-    "accuracy": 0.6849,
+    "accuracy": 0.6854,
     "brier": 0.2052,
-    "log_loss": 0.5988,
-    "n": 641
+    "log_loss": 0.5989,
+    "n": 642
    }
   }
  }

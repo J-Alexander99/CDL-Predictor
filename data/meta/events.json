@@ -5175,17 +5175,17 @@
    },
    {
     "best_of": 7,
-    "datetime": "2026-12-13T23:30:00+00:00",
+    "datetime": "2026-12-14T00:30:00+00:00",
     "id": 358270,
     "round": "Grand Finals",
-    "status": "upcoming",
+    "status": "complete",
     "team_1_id": 1,
     "team_1_name": "FaZe Vegas",
-    "team_1_score": null,
+    "team_1_score": 4,
     "team_2_id": 743,
     "team_2_name": "Paris Gentle Mates",
-    "team_2_score": null,
-    "winner_id": null
+    "team_2_score": 1,
+    "winner_id": 1
    }
   ],
   "name": "CDL Kickoff Pro-AM Tournament",
