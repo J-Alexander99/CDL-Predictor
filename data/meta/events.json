@@ -4708,7 +4708,7 @@
  "1245": {
   "division_id": 3,
   "end_date": "2026-12-13",
-  "final": false,
+  "final": true,
   "id": 1245,
   "matches": [
    {
